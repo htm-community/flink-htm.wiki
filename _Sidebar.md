@@ -2,6 +2,7 @@
 **Getting Started**
 
 * [[Installation]]
+* [[Examples]]
 
 **Using**
 
