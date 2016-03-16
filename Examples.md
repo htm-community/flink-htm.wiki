@@ -3,13 +3,15 @@
 A few examples are provided to familiarize you with using NuPIC in a Flink environment.
 
 ### Running the Examples
-1. Install Flink 1.0.x, and set FLINK_HOME to the install location. 
+1. Install Flink 1.0.x, and set FLINK_HOME to the install location.
 2. Start a local Flink environment.
 3. Browse to `http://localhost:8081/`
 ```
 [flink]$ bin/start-local.sh
 Starting jobmanager daemon on host host1.local
 ```  
+
+Consider increasing the number of task slots in the local environment, by editing the `taskmanager.numberOfTaskSlots` property in `$FLINK_HOME/conf/flink-conf.yaml`.
 
 The provided `bin/run-example` script launches the example program into the local Flink environment, using `flink run`.
 
