@@ -2,7 +2,7 @@ Welcome to the flink-htm wiki!  **flink-htm** is a library of connectors and str
 
 Be aware that the library is in an early stage of development.  The API is considered **not stable** at this time.
 
-Features of Apache Flink:
+Features of **Apache Flink**:
  - large-scale stream processing with exactly-once guarantees
  - powerful data transformations incl. windowing and aggregations
  - connectors to Kafka and HDFS
