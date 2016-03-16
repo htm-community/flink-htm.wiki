@@ -13,7 +13,7 @@ Starting jobmanager daemon on host host1.local
 
 The provided `bin/run-example` script launches the example program into the local Flink environment, using `flink run`.
 
-*Note that the examples are also runnable in your IDE.  In that situation an embedded Flink server is automatically launched.*
+*Note that the examples are also runnable in your IDE.  In that situation an embedded Flink environment is automatically used.*
 
 ## Hot Gym
 The Hot Gym example is based on the well-known example in NuPIC:
