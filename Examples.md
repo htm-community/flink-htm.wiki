@@ -2,6 +2,19 @@
 
 A few examples are provided to familiarize you with using NuPIC in a Flink environment.
 
+### Running the Examples
+1. Install Flink 1.0.x, and set FLINK_HOME to the install location. 
+2. Start a local Flink environment.
+3. Browse to `http://localhost:8081/`
+```
+[flink]$ bin/start-local.sh
+Starting jobmanager daemon on host host1.local
+```  
+
+The provided `bin/run-example` script launches the example program into the local Flink environment, using `flink run`.
+
+*Note that the examples are also runnable in your IDE.  In that situation an embedded Flink server is automatically launched.*
+
 ## Hot Gym
 The Hot Gym example is based on the well-known example in NuPIC:
 [One Hot Gym Prediction Tutorial](https://github.com/numenta/nupic/tree/master/examples/opf/clients/hotgym/prediction/one_gym).  See also the HTM.java implementation [here]
