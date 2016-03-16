@@ -1,6 +1,17 @@
 Welcome to the flink-htm wiki!  **flink-htm** is a library of connectors and streaming operations for [Apache Flink](http://flink.apache.org/) to integrate the [HTM-java](https://github.com/numenta/htm.java) library into streaming applications.
 
-Be aware that the library is in an early stage of development.  The API is not stable yet.
+Be aware that the library is in an early stage of development.  The API is considered **not stable** at this time.
+
+Features of Apache Flink:
+ - large-scale stream processing with exactly-once guarantees
+ - powerful data transformations incl. windowing and aggregations
+ - connectors to Kafka and HDFS
+ - flexible deployment options - embeddable thru to YARN-based clustering
+
+Features of **flink-htm**:
+ - HTM operations on Flink data streams
+ - River View connector
+ - Scala DSL for Network API
 
 **License information pending.**
 
