@@ -57,6 +57,18 @@ Launch the **traffic** Flink job:
 [flink-htm-examples]$ bin/run-example -p 1 traffic.Demo --output file:///tmp/traffic-output-1.csv
 ```
 
+Examine the output once the job completes.  The output consists of three columns - **datetime**, **streamId**, **Anomaly Score**.
+```
+[flink-htm-examples]$ cat /tmp/traffic-output-1.csv
+2015-08-03T00:55:25.000-04:00,204,1.0
+2015-08-03T10:07:25.000-04:00,204,1.0
+2015-08-03T11:07:25.000-04:00,204,1.0
+...
+2015-08-03T15:58:26.000-04:00,446,0.9
+2015-08-03T20:18:25.000-04:00,446,0.95
+2015-08-03T20:38:25.000-04:00,446,0.9
+```
+
 ### Increasing Parallelism
 In all situations, a separate HTM model will be trained for each traffic route, due to the `keyBy` operation on the inference stream.   To maximize performance, numerous task slots may be leveraged to train those models in parallel.   To increase the parallelism, adjust the `-p` flag passed to the `bin/run-example` script.   Be sure to configure your Flink environment to have sufficient task slots (as described at the top).
 
