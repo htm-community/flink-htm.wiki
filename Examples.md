@@ -46,3 +46,22 @@ Examine the output once the job completes.   The output consists of four columns
 12/31/10 22:00,5.0,5.1,0.025
 ```
 
+## NYC Traffic Tutorial
+Another well-known example in the NuPIC community is the [NYC Traffic Anomalies tutorial](https://github.com/nupic-community/htmengine-traffic-tutorial).   Given [a data stream of traffic](http://data.numenta.org/nyc-traffic/meta.html) reports provided by the NYDOT via the River View service, numerous HTM models are trained (in parallel) to detect anomalous traffic patterns.    In the original screencast, the models are used to identify highly anomalous routes occurring during a certain time period.
+
+The **flink-htm** embodiment is at [flink-htm-examples/.../traffic/Traffic.scala](https://github.com/nupic-community/flink-htm/blob/master/flink-htm-examples/src/main/scala/org/numenta/nupic/flink/streaming/examples/traffic/Traffic.scala).
+
+### Running
+Launch the **traffic** Flink job:
+```
+[flink-htm-examples]$ bin/run-example -p 1 traffic.Demo --output file:///tmp/traffic-output-1.csv
+```
+
+### Increasing Parallelism
+In all situations, a separate HTM model will be trained for each traffic route, due to the `keyBy` operation on the inference stream.   To maximize performance, numerous task slots may be leveraged to train those models in parallel.   To increase the parallelism, adjust the `-p` flag passed to the `bin/run-example` script.   Be sure to configure your Flink environment to have sufficient task slots (as described at the top).
+
+```
+[flink-htm-examples]$ bin/run-example -p 4 traffic.Demo --output file:///tmp/traffic-output-4.csv
+```
+
+Note that the job code sets the csv sink's parallelism to 1, to ensure that single file is written.   If not for that, numerous csv files would be emitted (one per parallel instance of the sink).
