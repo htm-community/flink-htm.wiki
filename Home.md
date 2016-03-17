@@ -13,6 +13,10 @@ Features of **flink-htm**:
  - River View connector
  - Scala DSL for Network API
 
-**License information pending.**
-
 Please read further by selecting a topic from the sidebar.
+
+## License
+
+Copyright © Numenta, Inc.
+
+Distributed under the GNU AFFERO GENERAL PUBLIC LICENSE Version 3.
