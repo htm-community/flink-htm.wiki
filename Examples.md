@@ -47,7 +47,7 @@ Examine the output once the job completes.   The output consists of four columns
 ```
 
 ## NYC Traffic Tutorial
-Another well-known example in the NuPIC community is the [NYC Traffic Anomalies tutorial](https://github.com/nupic-community/htmengine-traffic-tutorial).   Given [a data stream of traffic](http://data.numenta.org/nyc-traffic/meta.html) reports provided by the NYDOT via the River View service, numerous HTM models are trained (in parallel) to detect anomalous traffic patterns.    In the original screencast, the models are used to identify highly anomalous routes occurring during a certain time period.
+Another well-known example in the NuPIC community is the [NYC traffic anomalies tutorial](https://github.com/nupic-community/htmengine-traffic-tutorial).   Given [a data stream of traffic](http://data.numenta.org/nyc-traffic/meta.html) reports provided by the NYDOT via the River View service, numerous HTM models are trained (in parallel) to detect anomalous traffic patterns.    In the original screencast, the models are used to identify highly anomalous routes occurring during a certain time period.
 
 The **flink-htm** embodiment is at [flink-htm-examples/.../traffic/Traffic.scala](https://github.com/nupic-community/flink-htm/blob/master/flink-htm-examples/src/main/scala/org/numenta/nupic/flink/streaming/examples/traffic/Traffic.scala).
 
