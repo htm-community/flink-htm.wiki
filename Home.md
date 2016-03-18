@@ -6,7 +6,7 @@ Features of **Apache Flink**:
  - large-scale stream processing with exactly-once guarantees
  - powerful data transformations incl. windowing and aggregations
  - connectors to Kafka and HDFS
- - flexible deployment options - embeddable thru to YARN-based clustering
+ - flexible deployment options - embeddable into your app (no server required) or deployable as a cluster
 
 Features of **flink-htm**:
  - HTM operations on Flink data streams
