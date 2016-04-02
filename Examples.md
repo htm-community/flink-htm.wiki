@@ -30,7 +30,7 @@ Launch the **hotgym** Flink job:
 [flink-htm-examples]$ bin/run-example hotgym.Demo --input file://`pwd`/data/rec-center-hourly-no-header.csv --output file:///tmp/hotgym-output.csv
 ```
 
-Examine the output once the job completes.   The output consists of four columns - **datetime**, **Speed (actual)**, **Speed (predicted)**, **Anomaly Score**.
+Examine the output once the job completes.   The output consists of four columns - **datetime**, **Consumption (actual)**, **Consumption (predicted)**, **Anomaly Score**.
 
 ```
 [flink-htm-examples]$ cat /tmp/hotgym-output.csv
