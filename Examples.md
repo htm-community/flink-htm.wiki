@@ -57,7 +57,7 @@ Launch the **traffic** Flink job:
 [flink-htm-examples]$ bin/run-example -p 1 traffic.Demo --output file:///tmp/traffic-output-1.csv
 ```
 
-Examine the output once the job completes.  The output consists of three columns - **datetime**, **streamId**, **Anomaly Score**.
+Examine the output once the job completes.  The output consists of three columns - **datetime**, **streamId** (i.e. a particular route), **Anomaly Score**.
 ```
 [flink-htm-examples]$ cat /tmp/traffic-output-1.csv
 2015-08-03T00:55:25.000-04:00,204,1.0
