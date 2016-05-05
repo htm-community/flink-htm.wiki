@@ -3,7 +3,7 @@ Welcome to the flink-htm wiki!  **flink-htm** is a library of connectors and str
 Be aware that the library is in an early stage of development.  The API is considered **not stable** at this time.
 
 Introductory video:
-[Advanced HTM Processing with Apache Flink](https://www.youtube.com/watch?v=6__eC7W0f_I) 
+[Advanced HTM Processing with Apache Flink - YouTube](https://www.youtube.com/watch?v=6__eC7W0f_I) 
 
 Features of **Apache Flink**:
  - large-scale stream processing with exactly-once guarantees
