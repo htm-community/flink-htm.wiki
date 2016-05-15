@@ -1,6 +1,18 @@
 
 ## HTM Streams
 
+### Import the API/DSL
+#### Scala
+```
+import org.apache.flink.streaming.api.scala._
+import org.numenta.nupic.encoders.scala._
+import org.numenta.nupic.flink.streaming.api.scala._
+```
+
+### Define an HTM Network
+See the HTM.java documentation ([Network](http://numenta.org/docs/htm.java/org/numenta/nupic/network/Network.html)) for more information.
+
+### Learn Function
 
 
 
