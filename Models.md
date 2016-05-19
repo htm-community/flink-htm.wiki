@@ -1,4 +1,4 @@
-# Models
+> [Wiki](Home) ▸ **Models**
 
 **flink-htm** learns patterns in streaming data by applying an application-supplied HTM model.  The **HTM.java** library, which provides the implementation of HTM used by **flink-htm**, provides a [Network API](https://github.com/numenta/htm.java/wiki/NAPI-In-Depth-Component-Overview) with which to define the model.
 
