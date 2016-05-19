@@ -47,6 +47,6 @@ Apply a reset function to the HTMStream to identify inputs that represent the st
 **Statefulness**:  Use a stateful reset function for complex sequences, such as when the _end_ of a sequence is easiest to identify.
 
 ## Reliability
-The **flink-htm* operators fully support the checkpointing mechanism of Flink.    At checkpoint time, the HTM model is saved to checkpoint storage.   In the event of failure, the HTM model is restored to the most recent checkpoint.   The program should resume normally without loss of learned state.
+The **flink-htm** operators fully support the checkpointing mechanism of Flink.    At checkpoint time, the HTM model is saved to checkpoint storage.   In the event of failure, the HTM model is restored to the most recent checkpoint.   The program should resume normally without loss of learned state.
 
 **Note on savepoints**: the stored format of HTM models does not support format upgrades.   Do not upgrade the **flink-htm** dependency in an application with which you expect to restore a savepoint.
