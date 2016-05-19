@@ -1,5 +1,11 @@
 
 ## Imports
+To get started, import the **flink-htm** API into your streaming program.
+
+#### Java
+```
+import org.numenta.nupic.flink.streaming.api.HTM;
+```
 
 #### Scala
 ```
@@ -7,9 +13,6 @@ import org.apache.flink.streaming.api.scala._
 import org.numenta.nupic.encoders.scala._
 import org.numenta.nupic.flink.streaming.api.scala._
 ```
-
-## HTM Networks
-See the HTM.java documentation ([Network](http://numenta.org/docs/htm.java/org/numenta/nupic/network/Network.html)) for more information.
 
 ## DataStream Transformations
 **flink-htm** provides transformations of Flink DataStreams for online learning with HTM.
@@ -43,6 +46,7 @@ Apply a reset function to the HTMStream to identify inputs that represent the st
 
 **Statefulness**:  Use a stateful reset function for complex sequences, such as when the _end_ of a sequence is easiest to identify.
 
-## Event-Time Semantics
-
 ## Reliability
+The **flink-htm* operators fully support the checkpointing mechanism of Flink.    At checkpoint time, the HTM model is saved to checkpoint storage.   In the event of failure, the HTM model is restored to the most recent checkpoint.   The program should resume normally without loss of learned state.
+
+**Note on savepoints**: the stored format of HTM models does not support format upgrades.   Do not upgrade the **flink-htm** dependency in an application with which you expect to restore a savepoint.
