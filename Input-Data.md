@@ -21,7 +21,6 @@ val encoder = MultiEncoder(
     DateEncoder().name("timestamp").timeOfDay(21, 9.5),
     ScalarEncoder().name("consumption").n(50).w(21).maxVal(100.0).resolution(0.1).clipInput(true)
 )
-...
 val network = ...
 network.setEncoder(encoder)
 ```
