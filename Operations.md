@@ -1,4 +1,4 @@
-Please see the [[Examples]] to best understand how to use **flink-htm**.
+_Please see the [[Examples]] to best understand how to use **flink-htm**._
 
 ## Imports
 To get started, import the **flink-htm** API into your streaming program.
