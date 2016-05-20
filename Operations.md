@@ -20,6 +20,16 @@ import org.numenta.nupic.flink.streaming.api.scala._
 ## DataStream Transformations
 **flink-htm** provides transformations of Flink DataStreams for online learning with HTM.
 
+Here's a usage example:
+```
+val anomalyScores: DataStream[(DateTime,Double)] = env
+      .addSource(nycTraffic)
+      .keyBy("streamId")
+      .learn(network)
+      .resetOn(input => input.isStartOfDay)
+      .select(inference => (inference._1.datetime, inference._2.getAnomalyScore))
+```
+
 ### `Learn`
 _DataStream → HTMStream_
 
