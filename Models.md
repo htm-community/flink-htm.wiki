@@ -5,4 +5,4 @@
 See the [HTM.java API Documentation](http://numenta.org/docs/htm.java/) for more information.
 
 ### Network Factory
-The `learn` operator on DataStream expects a `NetworkFactory` instance to create `Network` instances as needed.  When applied to a normal 'DataStream', a single network instance is created.  When applied to a `KeyedStream`, a separate network instance is created for each key.
+The `learn` operator on DataStream expects a `NetworkFactory` instance to create `Network` instances as needed.  When applied to a normal `DataStream`, a single network instance is created.  When applied to a `KeyedStream`, a separate network instance is created for each key.
