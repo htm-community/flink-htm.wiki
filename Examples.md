@@ -3,7 +3,7 @@
 A few examples are provided to familiarize you with using NuPIC in a Flink environment.
 
 ### Running the Examples
-1. Install Flink 1.0.x, and set FLINK_HOME to the install location.
+1. Install Flink 1.3.x, and set FLINK_HOME to the install location.
 2. Start a local Flink environment.
 3. Browse to `http://localhost:8081/`
 ```
