@@ -18,6 +18,11 @@ Features of **flink-htm**:
 
 Please read further by selecting a topic from the sidebar.
 
+## System Requirements
+- Java 8
+- Apache Flink 1.3.x
+- HTM.java 0.6.13
+
 ## License
 
 Copyright © Numenta, Inc.
