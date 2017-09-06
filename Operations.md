@@ -33,7 +33,7 @@ val anomalyScores: DataStream[(DateTime,Double)] = env
 ### `Learn`
 _DataStream → HTMStream_
 
-Processes each input element with an HTM model to produce an inference element.   
+Processes each input element with a global HTM model to produce an inference element.  _Consider using a keyed stream to improve program parallelism._
 
 The learn function accepts a network specification as described in the next section.
 
